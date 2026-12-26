@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/DevSudhanshuRanjan/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/DevSudhanshuRanjan/LeetCode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0507-perfect-number](https://github.com/DevSudhanshuRanjan/LeetCode-Solutions/tree/master/0507-perfect-number) |
+| [0728-self-dividing-numbers](https://github.com/DevSudhanshuRanjan/LeetCode-Solutions/tree/master/0728-self-dividing-numbers) |
 | [0836-rectangle-overlap](https://github.com/DevSudhanshuRanjan/LeetCode-Solutions/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/DevSudhanshuRanjan/LeetCode-Solutions/tree/master/0877-stone-game) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/DevSudhanshuRanjan/LeetCode-Solutions/tree/master/1015-smallest-integer-divisible-by-k) |
